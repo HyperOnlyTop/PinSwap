@@ -1,0 +1,10 @@
+.business-dashboard { padding: 20px; }
+.business-header h2 { margin: 0 0 12px 0; }
+.business-tabs { display:flex; gap:8px; margin-bottom:12px }
+.business-tabs button { padding:8px 12px; border:1px solid #ddd; background:#fff; cursor:pointer }
+.business-tabs button.active { background:#2c9c4a; color:#fff; border-color:#2c9c4a }
+.business-content { background:#fff; padding:12px; border-radius:8px; box-shadow: 0 1px 4px rgba(0,0,0,0.04) }
+.data-table { width:100%; border-collapse: collapse }
+.data-table th, .data-table td { padding:8px 10px; border-bottom:1px solid #f0f0f0; text-align:left }
+.data-table img { border-radius:4px }
+.btn { padding:6px 10px; background:#2c9c4a; color:#fff; border:none; cursor:pointer; border-radius:4px }

@@ -1,0 +1,40 @@
+.public-forms.page-container {
+  max-width: 880px;
+  margin: 24px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(22, 28, 45, 0.08);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+.public-forms h2 {
+  margin: 0 0 8px 0;
+  font-size: 1.6rem;
+  color: #0f172a;
+}
+.public-forms p { color: #334155; margin-bottom: 16px }
+
+.pf-tabs { display:flex; gap:8px; margin-bottom: 16px }
+.pf-tab { padding:8px 12px; border-radius:8px; background:#f1f5f9; cursor:pointer; color:#0f172a; font-weight:600 }
+.pf-tab.active { background: linear-gradient(90deg,#2563eb,#7c3aed); color:white }
+
+.pf-form { display:block; }
+.pf-card { padding: 12px; border-radius:10px; border: 1px solid #e6eef8; background: linear-gradient(180deg, #ffffff, #fbfdff); margin-bottom: 12px }
+.pf-field { margin-bottom: 10px }
+.pf-field label { display:block; font-size:0.9rem; color:#0f172a; margin-bottom:6px }
+.pf-field input[type="text"], .pf-field input[type="email"], .pf-field textarea {
+  width:100%; padding:10px 12px; border-radius:8px; border:1px solid #dbeafe; background:#f8fafc; outline:none; box-sizing:border-box
+}
+.pf-field textarea { min-height:100px; resize:vertical }
+
+.pf-actions { display:flex; gap:8px; margin-top:12px }
+.btn-pf { padding:10px 14px; border-radius:8px; border:0; cursor:pointer; font-weight:600 }
+.btn-pf.primary { background: linear-gradient(90deg,#2563eb,#7c3aed); color:#fff }
+.btn-pf.ghost { background:transparent; border:1px solid #e2e8f0 }
+
+.pf-message { margin-top:12px; padding:10px 12px; border-radius:8px; background:#f1f5f9; color:#0f172a }
+
+@media (max-width:720px) {
+  .public-forms.page-container { margin: 12px; padding: 14px }
+  .pf-tabs { flex-wrap:wrap }
+}
